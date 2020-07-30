@@ -1,5 +1,3 @@
-# Release
-
 The release process utilizes the `release-maven-plugin` in.  For this plugin we will simply use the `release` goal to handle version renaming and tagging.  A GitHub Action will then trigger on any tag named `release/*`.  This action will build & test the project and publish the resulting `target/udf-azure-boards*.jar` to a newly created release with that version number.
 
 ### To perform a release
