@@ -9,3 +9,7 @@ Published releases are found here:  [https://github.com/takipi/udf-azure-boards/
 3. Then run `mvn release:clean` to remove the rollback files.
 
 Note:  At this time we are not releasing this JAR to Maven Central.  We may do this at a later time if we decide to package this plugin with our product.
+
+
+Skipped Release Notes:
+1.0.6 - GitHub Action feature was deprecated so this never released a final artifact properly
